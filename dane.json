@@ -5,6 +5,18 @@
             "tytul": "Władca Pierścieni",
             "gatunek": "fantastyka",
             "autor": "J.R.R. Tolkien"
+        },
+        {
+            "id": 2,
+            "tytul": "Biblia",
+            "gatunek": "tekst religijny",
+            "autor": "Jezus"
+        },
+        {
+            "id": 3,
+            "tytul": "Gry losowe",
+            "gatunek": "literatura piękna",
+            "autor": "Joanna Dziwak"
         }
     ]
 }
